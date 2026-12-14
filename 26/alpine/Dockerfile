@@ -1,11 +1,11 @@
-FROM node:26-alpine3.24 as staging
+FROM node:26-alpine3.25 as staging
 
 RUN apk --no-cache add binutils
 
 RUN strip -s /usr/local/bin/node
 
 #---------------------------------------------------------------------
-FROM alpine:3.24
+FROM alpine:3.25
 LABEL maintainer="Wonderlic DevOps <DevOps@wonderlic.com>"
 
 RUN addgroup -g 1000 node \
